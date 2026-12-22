@@ -1,5 +1,9 @@
 # Computer Network Lab
 
+**Nazmus Sakib**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazmussakib247)
+
 My Computer Networks lab work from coursework at NUBT Khulna. It has socket
 programming labs in Python and my notes for the Cisco Packet Tracer labs.
 
